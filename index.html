@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Online Store</title>
+  <!-- link css -->
+   <link rel="stylesheet" href="asset/styles/style.css">
+  <!-- link js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- link css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- 🔹 Navbar -->
+  <nav class="navbar navbar-expand-lg shadow-sm sticky-top">
+    <div class="container">
+      <!-- Logo + Text -->
+      <a class="navbar-brand" href="#" id="logo">
+        <img src="asset/img/unnamed.jpg" alt="Logo"
+             style="width:48px; height:48px; object-fit:contain; border-radius:8px;">
+        <span class="ms-3 rainbow-text" style="font-size:1.25rem; letter-spacing:0.5px;">
+          Computer Online Store
+        </span>
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#orders">Orders</a></li>
+          <li class="nav-item"><a class="nav-link" href="#login">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="#register">Register</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🏠 Hero -->
+  <section id="home" class="hero">
+    <h1 class="fw-bold">Welcome to Our Computer Online Store</h1>
+    <p>Find the latest laptops, accessories & gadgets at the best prices!</p>
+    <a href="#products" class="btn btn-light btn-lg px-4 shadow">Shop Now</a>
+  </section>
+
+  <!-- 💻 Products -->
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4 fw-bold text-primary">🖥️ Computer Products</h2>
+
+      <div class="text-center mb-5">
+        <input type="text" id="searchInput" class="form-control w-50 mx-auto shadow-sm"
+               placeholder="🔍 Search for a product...">
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-3">
+          <div class="card product-card border-0 shadow-sm">
+            <img src="asset/img/M4 MacbookPro.jpg" class="card-img-top" alt="Laptop">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">M4 Pro</h5>
+              <p class="text-muted mb-2">Model: 2025</p>
+              <p class="card-text fs-5 fw-semibold text-success">$899</p>
+              <button class="btn btn-primary px-4">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card border-0 shadow-sm">
+            <img src="asset/img/M2 MacbookPro.jpg" class="card-img-top" alt="Laptop">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">MacBook Pro M2</h5>
+              <p class="text-muted mb-2">Model: 2025</p>
+              <p class="card-text fs-5 fw-semibold text-success">$1,299</p>
+              <button class="btn btn-primary px-4">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card border-0 shadow-sm">
+            <img src="asset/img/Macbook Pro 16.webp" class="card-img-top" alt="Laptop">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">MacBook Pro 16"</h5>
+              <p class="text-muted mb-2">Model: 2025</p>
+              <p class="card-text fs-5 fw-semibold text-success">$1,899</p>
+              <button class="btn btn-primary px-4">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🧾 Orders -->
+  <section id="orders" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4 fw-bold text-primary">🧾 Your Orders</h2>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle shadow-sm">
+          <thead class="table-primary">
+            <tr>
+              <th>#</th>
+              <th>Item</th>
+              <th>Qty</th>
+              <th>Tax</th>
+              <th>Subtotal</th>
+              <th>Total</th>
+              <th>Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>MacBook Pro</td>
+              <td>1</td>
+              <td>5%</td>
+              <td>$950</td>
+              <td>$997.5</td>
+              <td>2025-10-14</td>
+              <td>
+                <button class="btn btn-sm btn-warning me-1">Update</button>
+                <button class="btn btn-sm btn-danger">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⚙️ Footer -->
+  <footer>
+    <p>© 2025 Computer Shop | Designed by <b>Mony & Panha</b></p>
+  </footer>
+
+  <!-- JS Script -->
+   <script src="asset/script/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Computer Shop</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    * {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* 🎥 Video background styling */
+    #bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* 🌓 Optional dark overlay for contrast */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 0;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      color: white;
+    }
+
+    /* 💎 Login Card */
+    .login-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      padding: 40px;
+      width: 100%;
+      max-width: 400px;
+      z-index: 1;
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    .login-card h2 {
+      font-weight: 600;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .form-control {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .form-control::placeholder {
+      color: #eee;
+    }
+
+    .form-control:focus {
+      background: rgba(255, 255, 255, 0.3);
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+      color: #fff;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      border: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      transform: scale(1.03);
+    }
+
+    a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: #ddd;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .login-card img {
+      border-radius: 50%;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+  </style>
+</head>
+<body>
+  <!-- 🎬 Background video -->
+  <video autoplay muted loop id="bg-video">
+    <source src="https://motionbgs.com/media/5175/neural-networks-ai.960x540.mp4" type="video/mp4">
+  </video>
+
+  <div class="login-card">
+  <!-- Logo -->
+  <div class="text-center mb-3">
+    <img src="asset/img/unnamed" alt="Computer Shop Logo" width="80" />
+  </div>
+
+  <h2>User Login</h2>
+  <form id="loginForm">
+    <div class="mb-3">
+      <label for="loginEmail" class="form-label">Email</label>
+      <input type="email" class="form-control" id="loginEmail" placeholder="Enter your email" required />
+    </div>
+    <div class="mb-3">
+      <label for="loginPassword" class="form-label">Password</label>
+      <input type="password" class="form-control" id="loginPassword" placeholder="Enter your password" required />
+    </div>
+    <div id="loginMessage" class="text-center mb-2"></div>
+    <button type="submit" class="btn btn-primary w-100">Login</button>
+    <p class="text-center mt-3 mb-0">
+      Don’t have an account?
+      <a href="register.html">Sign Up</a>
+    </p>
+  </form>
+</div>
+
+
+  <script src="../script.js"></script>
+</body>
+</html>
